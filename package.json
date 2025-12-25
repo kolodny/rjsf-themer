@@ -1,0 +1,32 @@
+{
+  "name": "rjsf-themer",
+  "version": "0.0.0",
+  "description": "Theme creator for React JSONSchema Form",
+  "main": "dist/index.js",
+  "scripts": {
+    "prepublishOnly": "npm run build",
+    "build": "tsc"
+  },
+  "files": [
+    "dist/"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kolodny/rjsf-themer.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kolodny/rjsf-themer/issues"
+  },
+  "homepage": "https://github.com/kolodny/rjsf-themer#readme",
+  "devDependencies": {
+    "@rjsf/core": "^6.1.2",
+    "@rjsf/utils": "^6.1.2",
+    "@types/react": "^19.2.7",
+    "react": "^19.2.3",
+    "typescript": "^5.9.3"
+  }
+}
